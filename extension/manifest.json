@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Rayzo Island Bridge",
+  "version": "1.0.0",
+  "description": "Lets the Rayzo Player Dynamic Island show, answer and hang up calls on WhatsApp, Messenger, Facebook, Instagram, Meet and more, and shows when a web page uses your microphone or camera.",
+  "permissions": ["alarms", "tabs"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["*://web.whatsapp.com/*", "*://*.messenger.com/*", "*://*.facebook.com/*", "*://*.instagram.com/*", "*://meet.google.com/*", "*://discord.com/*", "*://web.telegram.org/*", "*://teams.microsoft.com/*", "*://teams.live.com/*", "*://app.zoom.us/*"],
+      "js": ["page.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": ["*://web.whatsapp.com/*", "*://*.messenger.com/*", "*://*.facebook.com/*", "*://*.instagram.com/*", "*://meet.google.com/*", "*://discord.com/*", "*://web.telegram.org/*", "*://teams.microsoft.com/*", "*://teams.live.com/*", "*://app.zoom.us/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "action": { "default_popup": "popup.html", "default_title": "Rayzo Player Island" },
+  "icons": { "16": "icon16.png", "32": "icon32.png", "48": "icon48.png", "128": "icon128.png" }
+}

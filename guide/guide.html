@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rayzo Player: user guide</title>
+<style>
+:root{--bg:#0b0b0e;--panel:#14141a;--line:#ffffff14;--text:#f3f3f6;--muted:#9d9da8;--acc:#7c6cff;--acc2:#35d6a5;color-scheme:dark}
+@media (prefers-color-scheme:light){:root{--bg:#f6f6f9;--panel:#fff;--line:#00000014;--text:#17171c;--muted:#5d5d68;color-scheme:light}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
+.wrap{display:grid;grid-template-columns:260px 1fr;max-width:1180px;margin:0 auto;gap:40px;padding:0 24px}
+nav{position:sticky;top:0;align-self:start;height:100vh;padding:34px 0;overflow:auto}
+nav b{display:block;font-size:1.25rem;letter-spacing:-.01em;margin-bottom:4px}
+nav small{color:var(--muted);display:block;margin-bottom:22px}
+nav a{display:block;color:var(--muted);text-decoration:none;padding:7px 12px;border-radius:10px;font-size:.93rem;transition:background-color .2s,color .2s}
+nav a:hover{background:var(--panel);color:var(--text)}nav a.on{background:var(--panel);color:var(--text);box-shadow:inset 3px 0 0 var(--acc)}
+main{padding:34px 0 120px;min-width:0}
+.hero{padding:44px 40px;border-radius:28px;background:radial-gradient(120% 140% at 0% 0%,#7c6cff55,transparent 60%),radial-gradient(100% 120% at 100% 100%,#35d6a540,transparent 60%),var(--panel);border:1px solid var(--line);margin-bottom:40px}
+.hero h1{font-size:2.5rem;margin:0 0 8px;letter-spacing:-.03em}.hero p{margin:0;color:var(--muted);font-size:1.1rem;max-width:620px}
+section{margin:0 0 54px;scroll-margin-top:24px}
+h2{font-size:1.65rem;letter-spacing:-.02em;margin:0 0 6px}h3{font-size:1.08rem;margin:26px 0 6px}
+p{margin:8px 0}.lead{color:var(--muted)}
+ul,ol{padding-left:22px}li{margin:6px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:14px 0}
+.tip{border-left:4px solid var(--acc2)}.warn{border-left:4px solid #ff9f0a}
+kbd{background:var(--panel);border:1px solid var(--line);border-bottom-width:2px;border-radius:7px;padding:1px 7px;font:.85em ui-monospace,Consolas,monospace}
+code{background:var(--panel);border-radius:6px;padding:1px 6px;font:.9em ui-monospace,Consolas,monospace}
+table{border-collapse:collapse;width:100%;margin:12px 0}td,th{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--muted);font-weight:600;font-size:.85rem;text-transform:uppercase;letter-spacing:.05em}
+.tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:2px 9px;border-radius:999px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;vertical-align:2px;margin-left:6px}
+@media (max-width:860px){.wrap{grid-template-columns:1fr}nav{position:static;height:auto;padding:20px 0}}
+</style></head><body>
+<div class="wrap">
+<nav id="nav"><b>Rayzo Player</b><small>User guide · version 2.1</small></nav>
+<main>
+<div class="hero"><h1>Welcome to Rayzo Player</h1><p>Your own music, the music of the internet, and a small notch at the top of your screen that does a lot more than play songs. This guide shows how everything works.</p></div>
+
+<section id="start"><h2>Getting started</h2>
+<ol><li>Open <b>Settings</b> (the gear at the top right) and press <b>Choose music folder</b>. Rayzo Player reads your songs, covers and tags.</li>
+<li>Press a song to play it. Use <kbd>Space</kbd> to pause, <kbd>Ctrl</kbd>+<kbd>K</kbd> to search your library.</li>
+<li>No music on the computer? Open <b>Home</b>: songs from the internet are right there, or use <b>Search online</b>.</li></ol>
+<div class="card tip"><b>Your place is remembered.</b> Close the app and open it again: the last song, its position, and the queue come back, for your files and for online songs.</div></section>
+
+<section id="home"><h2>Home</h2>
+<p class="lead">Home shows what you left off with, your mixes, and rows of online music: Trending now, Pop, Hip hop, Trending Bangla, Bangla 90s and old classics, Underrated Bangla, 90s and 80s English hits, old era classics, Underrated English, Jazz, Classical and Chill. Rows named "Because you listen to…" follow your own listening.</p>
+<p>Hide anything you do not want: <b>Settings → Home page</b> has a switch for every row, for the whole online part, and for the <b>Now playing panel</b> on the right.</p></section>
+
+<section id="search"><h2>Search online</h2>
+<p>Press <b>Search online</b> at the top right. Type a song, an artist or a line you remember: suggestions appear as you type (use <kbd>↑</kbd> <kbd>↓</kbd> <kbd>Enter</kbd>). Switch the little <b>Songs / Lyrics</b> toggle to <b>Lyrics</b> when all you remember is a line of the song. The coloured <b>vibes</b> (Chill, Workout, Heartbreak, Late night drive…) start a search for a mood in one tap. The first result is the <b>Top match</b>; press it to play.</p></section>
+
+<section id="lyrics"><h2>Lyrics</h2>
+<ul><li>Press the lyrics button in the player bar. Synced lyrics follow the song and you can press a line to jump to it.</li>
+<li><b>Online songs have lyrics too.</b> Rayzo Player looks them up while you listen and remembers them for next time.</li>
+<li>For your own files, use <b>Find lyrics</b> in a song's menu. The lyrics are saved next to the song; if that folder is read-only they are saved inside the app's folder instead.</li>
+<li>Nothing found? Open <b>Settings → Playback → Check connection</b> to see which lyric and cover sites this computer can reach.</li></ul></section>
+
+<section id="lock"><h2>Lock screen view <span class="tag">new</span></h2>
+<p>In full screen press the <b>lock</b> button. You get a big clock, the date and year, a blurred cover, large synced lyrics, a glass player (cover, title, seek bar, previous, play, next), the <b>Up next</b> queue, a <b>volume</b> bar and the <b>output device</b> picker. The screen stays awake while it is open.</p>
+<div class="card tip"><b>To unlock, spin the record.</b> At the bottom is a small vinyl record. Drag it round and round (about one and a half turns) and the screen closes in a circle. <kbd>Esc</kbd> also closes it.</div>
+<p>Windows itself does not let any app draw lyrics on the real lock screen. While lyrics are open, the line that is playing replaces the artist name on the lock screen's music card, and the display is kept awake. Close the lyrics and the screen can sleep again. An optional switch under <b>Settings → Playback</b> makes your real lock screen picture follow the cover of the song.</p></section>
+
+<section id="island"><h2>The island</h2>
+<p>The small black pill at the top of the screen. <b>Moving the mouse over it does nothing.</b> <b>Click it</b> to open the big card; move away and it closes. While music plays the small pill shows the cover, the time and weather, and the music bars (you can turn the time and weather off in Settings).</p>
+<table><tr><th>Slide</th><th>What it does</th></tr>
+<tr><td>Music</td><td>Cover, seek bar, controls, the date strip (swipe or scroll; click for a full calendar), three clocks (swipe the time), a timer and a stopwatch.</td></tr>
+<tr><td>Weather</td><td>Current weather and the next days for your place.</td></tr>
+<tr><td>Notes</td><td>Any number of notes with their own names. Click the title or the text and type.</td></tr>
+<tr><td>Clipboard</td><td>Everything you copy, with pin, delete and "delete all". Passwords copied from a password manager are skipped.</td></tr>
+<tr><td>Files</td><td>Drop files in, drag them out later into any web page or message.</td></tr>
+<tr><td>Notifications</td><td>Windows and website notifications in a list. Clear one, or all.</td></tr>
+<tr><td>System</td><td>CPU, memory, graphics, internet speed (with a speed test).</td></tr>
+<tr><td>Quick controls</td><td>Brightness and volume sliders (start dragging anywhere; tap the icon to mute), Wi-Fi, Bluetooth, Night light, microphone mute.</td></tr>
+<tr><td>Recorder</td><td>Record your voice, play it back, save it as a .wav in <code>Documents\Rayzo Recordings</code>.</td></tr>
+<tr><td>Dictionary</td><td>English to Bangla (and back) with meanings.</td></tr></table>
+<h3>Small pop-ups</h3>
+<p>Wi-Fi and charger events, notifications, and <b>earbuds</b>: when Bluetooth earbuds connect the island shows their name, "Connecting…", then "Connected" and the battery when Windows knows it. (Most earbuds only report one battery value, not each bud and the case separately.)</p>
+<h3>Orange and green dots</h3>
+<p>Green on the left: a camera is on. Orange on the right: a microphone is in use. <b>Settings → Dynamic Island</b> shows live which app is using them.</p></section>
+
+<section id="calls"><h2>Answering calls from the island</h2>
+<p>Install the browser extension once. After that, a call on WhatsApp Web, Messenger, Facebook, Instagram, Meet and others shows the caller's name with a green <b>Answer</b> and a red <b>Decline</b> button. An outgoing call shows "Calling…" and the timer starts only when the other person answers. A red button hangs up.</p>
+<ol><li>Keep Rayzo Player running.</li>
+<li>Open <b>Settings → Dynamic Island → Browser extension</b> and press <b>Open the extension folder</b>.</li>
+<li>In Chrome open <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>).</li>
+<li>Switch on <b>Developer mode</b>.</li>
+<li>Press <b>Load unpacked</b> and choose that folder.</li>
+<li>Pin the extension and click it: it should say <i>Connected</i>. Reload your WhatsApp tab.</li></ol>
+<div class="card warn">After an update, press the round reload arrow on the extension in <code>chrome://extensions</code>.</div></section>
+
+<section id="output"><h2>Output device and volume</h2>
+<p>The speaker button next to the volume (and the one in the lock screen view) lists your sound outputs: laptop speakers, Bluetooth earbuds, headphones. Choosing one switches the Windows default output, so online songs follow too. The island's volume slider changes the Windows volume.</p></section>
+
+<section id="night"><h2>Night light</h2>
+<p>The island's Night light tile has four steps (Off, Soft, Warm, Warmer) and makes the whole screen warmer, like Windows' own Night light. The level is remembered.</p></section>
+
+<section id="mini"><h2>The small YouTube player</h2>
+<p>Online songs play through YouTube's own player, which has to stay visible. <b>Settings → Playback → The small YouTube player → Tucked away</b> slides it off the edge of the screen with only a thin tab left; move the mouse to the tab to bring it back. In the lock screen view it tucks away by itself.</p></section>
+
+<section id="shortcuts"><h2>Shortcuts</h2>
+<table><tr><td><kbd>Space</kbd></td><td>Play / pause</td></tr><tr><td><kbd>Ctrl</kbd>+<kbd>K</kbd></td><td>Search your library</td></tr><tr><td><kbd>Esc</kbd></td><td>Close the lyrics, full screen or lock screen view</td></tr><tr><td><kbd>Tab</kbd></td><td>Move between buttons (a frame shows where you are)</td></tr></table></section>
+
+<section id="help"><h2>When something does not work</h2>
+<ul><li><b>Find lyrics or cover fails:</b> <b>Settings → Playback → Check connection</b>. If every line says OK the sites are reachable; the message in the app then shows the real reason.</li>
+<li><b>The island stops reacting:</b> it restarts itself after the PC wakes up or the screen is unlocked. If it still misbehaves, send the file <code>island.log</code> from <code>%AppData%\my-music-player</code>.</li>
+<li><b>No sound on earbuds:</b> choose them in the output list; in Windows Sound settings pick the "Headphones" entry, not "Hands-Free".</li>
+<li><b>The app uses a lot of processor:</b> <b>Settings → Performance → What uses the processor right now</b> lists every part with its use. Online songs are the usual cause (YouTube video); keep <b>Less processor use for online songs</b> on and the video quality on <b>Lowest</b>.</li>
+<li><b>Dots, brightness or volume do nothing:</b> brightness works on laptop screens only; the Settings rows show a reason when a Windows feature cannot start.</li></ul></section>
+
+<section id="new21"><h2>What is new in 2.1</h2>
+<ul><li><b>Lyrics and covers work again.</b> A mistake in the app made every lyric, cover, translation and search-suggestion request fail from the start; that is fixed. Online songs get timed lyrics too, and nothing is shown where there are none.</li>
+<li>Home: the shortcut tiles moved into the library panel (Recently played, Most played, Your stats); the empty "Made for you" mixes are gone; cards without a cover get a coloured cover; a new online home with a featured song, filters, a Top 10 chart and rows with play buttons.</li>
+<li>A slimmer player bar at the bottom.</li>
+<li>Island: the music slide takes the colour of the cover, long titles use two lines, files and notifications are easier to read, and the call buttons can be pressed reliably.</li>
+<li>The app icon is a proper Windows icon.</li></ul></section>
+
+<section id="new"><h2>What is new in 2.0</h2>
+<ul><li>New name: <b>Rayzo Player</b>.</li><li>Lock screen view with a record that you spin to unlock, volume, output picker and lyrics for online songs.</li><li>Online Home with English and Bangla rows, 90s, 80s and old classics, underrated songs.</li><li>New search page with suggestions, lyric mode and vibes.</li><li>The island opens with a click; time and weather while playing; earbuds card; calls with Answer / Decline.</li><li>Resume exactly where you stopped, also for online songs.</li><li>Output devices that really switch; Night light that really changes the screen; island that survives a locked screen.</li></ul></section>
+</main></div>
+<script>
+const nav=document.getElementById('nav'),secs=[...document.querySelectorAll('main section')];
+secs.forEach(s=>{const a=document.createElement('a');a.href='#'+s.id;a.textContent=s.querySelector('h2').textContent.replace(/\s*new$/,'');nav.appendChild(a)});
+const links=[...nav.querySelectorAll('a')];
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id))}})},{rootMargin:'-20% 0px -70% 0px'});
+secs.forEach(s=>io.observe(s));
+</script></body></html>
